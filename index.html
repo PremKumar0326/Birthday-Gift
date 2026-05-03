@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Sarah 💖</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 999;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 25px;
+  line-height: 1.7;
+}
+
+button {
+  background: #ff3d68;
+  color: white;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.section {
+  padding: 30px 18px;
+}
+
+.card {
+  max-width: 750px;
+  margin: 20px auto;
+  padding: 25px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 25px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.story-scene {
+  display: none;
+  animation: fade 0.8s ease-in-out;
+}
+
+.story-scene.active {
+  display: block;
+}
+
+.story-scene h3 {
+  font-size: 1.5rem;
+  color: #fff7f7;
+}
+
+.story-scene p {
+  line-height: 1.8;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.timeline-buttons {
+  margin-top: 20px;
+}
+
+.footer {
+  padding: 40px 20px;
+  font-size: 1.1rem;
+}
+
+.heart {
+  font-size: 3rem;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="confetti"></canvas>
+
+<section class="hero">
+  <div class="heart">💖</div>
+  <h1>Happy Birthday Sarah</h1>
+  <p class="subtitle">
+    To the girl who became my favourite memory, my softest feeling,
+    and the most beautiful chapter of my life.
+  </p>
+  <button onclick="startConfetti()">Tap for Birthday Magic 🎉</button>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>Dear Sarah 💌</h2>
+    <p>
+      I don’t know if words can ever explain what you mean to me.
+      From the first day I saw you in Cardiff, something in my heart changed.
+      Your smile, your shyness, your presence, and every little moment with you
+      became a memory I will always carry.
+    </p>
+    <p>
+      On your birthday, I just want you to know that you are special,
+      beautiful, and unforgettable. No matter where life takes us,
+      the story we shared will always remain close to my heart.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>🎬 Our Love Story</h2>
+
+    <div class="story-scene active">
+      <h3>Scene 1: Cardiff</h3>
+      <p>
+        A beautiful girl named Sarah came to Cardiff for her Masters. A boy also came
+        for his Masters, not knowing that destiny was taking him to the same house.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 2: The First Night</h3>
+      <p>
+        One night, around 9 PM, Sarah came home after work.
+        The boy was sitting on the sofa. They exchanged names,
+        shook hands, and that simple moment became love at first sight.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 3: The Kitchen Morning</h3>
+      <p>
+        The next morning, he saw her washing dishes.
+        He thought she was someone else, but when she turned around,
+        it was Sarah. Both were surprised, and their first real conversation began.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 4: University Walks</h3>
+      <p>
+        Day by day, their bond grew stronger.
+        They walked together to university, passing the lake,
+        sharing small talks, smiles, and beautiful moments.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 5: The Forever Flower</h3>
+      <p>
+        One day, he plucked dried pampas flower in university and gave it to Sarah in front of everyone. as a sign of love and 
+        She loved it and promised to keep it forever.
+        That flower became a symbol of their love.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 6: London & Winter Wonderland</h3>
+      <p>
+        He surprised Sarah by taking her to London for her visa process.
+        After that, they went to Winter Wonderland, enjoyed rides,
+        played games. that day was the best day of their lives
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 7: Germany Distance</h3>
+      <p>
+        Sarah went to Germany for Christmas and New Year.
+        He missed her deeply, but they stayed connected through calls and messages
+        until she returned after 17 days.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 8: The Audi A1</h3>
+      <p>
+        He bought a white Audi so they could go anywhere together.
+        Grocery shopping, beaches, long drives, songs, cooking, and laughter
+        made them feel like a small happy family.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 9: Her Birthday</h3>
+      <p>
+        On Sarah’s birthday, he decorated the car boot with balloons,
+        flowers, and cake. He took her to the beach and later planned a picnic,
+        just wanting to see her smile.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Scene 10: The Hardest Goodbye</h3>
+      <p>
+        When Sarah had to return to India, they cried, packed bags,
+        drove to London, visited the London Eye one last time,
+        and finally said goodbye at the airport with broken hearts.
+      </p>
+    </div>
+
+    <div class="story-scene">
+      <h3>Final Scene</h3>
+      <p>
+        Even after everything, one feeling remains:
+        Sarah, you were never just a part of my life.
+        You were the love story my heart will never forget.
+      </p>
+    </div>
+
+    <div class="timeline-buttons">
+      <button onclick="prevScene()">⬅ Previous</button>
+      <button onclick="nextScene()">Next ➡</button>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="card">
+    <h2>My Birthday Wish For You 🎂</h2>
+    <p>
+      Happy Birthday, Sarah.
+      I hope your life becomes as beautiful as your heart.
+      I hope every dream you carry comes true.
+      I hope you always find happiness, peace, love, and success.
+    </p>
+    <p>
+      And somewhere, in some corner of your heart,
+      I hope this little website reminds you that you were loved deeply,
+      truly, and beautifully.
+    </p>
+  </div>
+</section>
+
+<div class="footer">
+  Made with love, memories, and a heart that still remembers you 💖
+</div>
+
+<script>
+const canvas = document.getElementById("confetti");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let confettiPieces = [];
+
+function randomColor() {
+  const colors = ["#ff4d6d", "#ffd166", "#06d6a0", "#4cc9f0", "#ffffff", "#f72585"];
+  return colors[Math.floor(Math.random() * colors.length)];
+}
+
+function createConfetti() {
+  return {
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height - canvas.height,
+    size: Math.random() * 8 + 4,
+    speed: Math.random() * 4 + 2,
+    color: randomColor(),
+    rotation: Math.random() * 360
+  };
+}
+
+function startConfetti() {
+  confettiPieces = [];
+  for (let i = 0; i < 180; i++) {
+    confettiPieces.push(createConfetti());
+  }
+  animateConfetti();
+}
+
+function animateConfetti() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  confettiPieces.forEach(piece => {
+    ctx.save();
+    ctx.translate(piece.x, piece.y);
+    ctx.rotate(piece.rotation);
+    ctx.fillStyle = piece.color;
+    ctx.fillRect(0, 0, piece.size, piece.size / 2);
+    ctx.restore();
+
+    piece.y += piece.speed;
+    piece.x += Math.sin(piece.y * 0.02);
+    piece.rotation += 0.05;
+
+    if (piece.y > canvas.height) {
+      piece.y = -10;
+      piece.x = Math.random() * canvas.width;
+    }
+  });
+
+  requestAnimationFrame(animateConfetti);
+}
+
+let sceneIndex = 0;
+const scenes = document.querySelectorAll(".story-scene");
+
+function showScene(index) {
+  scenes.forEach(scene => scene.classList.remove("active"));
+  scenes[index].classList.add("active");
+}
+
+function nextScene() {
+  sceneIndex = (sceneIndex + 1) % scenes.length;
+  showScene(sceneIndex);
+}
+
+function prevScene() {
+  sceneIndex = (sceneIndex - 1 + scenes.length) % scenes.length;
+  showScene(sceneIndex);
+}
+
+window.addEventListener("resize", () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+});
+</script>
+
+</body>
+</html>
